@@ -135,7 +135,7 @@ request three.
 
 ## Not to be confused with Gardener
 
-[Gardener](https://github.com/ellmos-ai/GARDENER) uses the words `absorb()`,
+[Gardener](https://github.com/open201miles/gardener) uses the words `absorb()`,
 `materialize()` and `.absorber/` for pulling **files into its database**. That is a
 different tool solving a different problem, and the two do not interact. Absorber here
 goes the other way: clipboard content **out** into the file system.

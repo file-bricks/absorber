@@ -140,7 +140,7 @@ eine Sekunde, die Namensanfrage drei.
 
 ## Nicht zu verwechseln mit Gardener
 
-[Gardener](https://github.com/ellmos-ai/GARDENER) verwendet die Begriffe `absorb()`,
+[Gardener](https://github.com/open201miles/gardener) verwendet die Begriffe `absorb()`,
 `materialize()` und `.absorber/` für das Einziehen von **Dateien in seine Datenbank**.
 Das ist ein anderes Werkzeug für ein anderes Problem, und die beiden haben nichts
 miteinander zu tun. Absorber hier geht den umgekehrten Weg: Inhalt der Zwischenablage
